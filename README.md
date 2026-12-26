@@ -20,5 +20,6 @@ person can even send the message, and the punch lands in a single read.
 python3 -P -s main.py
 ```
 
-Writes the line to `/output/entry.txt` (UTF-8, one line, within the
-140-character gate). Python standard library only, deterministic.
+Writes the line to `/output/entry.txt` (UTF-8, one line, 110 characters,
+within the 140-character gate). Python standard library only, deterministic:
+two consecutive runs produce byte-identical output.
