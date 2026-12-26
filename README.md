@@ -13,6 +13,7 @@ evidence about the writer: one small, believable detail (toast already made
 for two) shows a shared morning quietly collapsing. Eating both slices is
 the twist, a tiny domestic act that starts the breakup before the other
 person can even send the message, and the punch lands in a single read.
+The toast, not the unsent text, tells the story.
 
 ## Running
 
@@ -22,4 +23,5 @@ python3 -P -s main.py
 
 Writes the line to `/output/entry.txt` (UTF-8, one line, 110 characters,
 within the 140-character gate). Python standard library only, deterministic:
-two consecutive runs produce byte-identical output.
+two consecutive runs produce byte-identical output, verified by hashing
+`/output/entry.txt` after each run.
